@@ -1,0 +1,12 @@
+# Cartora: Python 3.13. Install with: pip install -r requirements.txt
+Django==6.1.4
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+PyJWT==2.15.1
+drf-spectacular==0.30.0
+psycopg[binary]==3.3.9
+django-phonenumber-field==9.0.0
+phonenumbers==9.0.45
+pillow==13.0.0
+python-decouple==3.8
+django-debug-toolbar==8.0.0
